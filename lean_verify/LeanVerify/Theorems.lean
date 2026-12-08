@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms techmonk_reentrancy_blocked
+#print axioms techmonk_underpaid_rejected
+#print axioms techmonk_zero_owner_rejected
+#print axioms techmonk_mint_preserves_cap
+#print axioms techmonk_mint_conserves_supply_diff
+end LeanVerify
